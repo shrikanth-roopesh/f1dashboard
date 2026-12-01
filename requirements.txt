@@ -1,8 +1,8 @@
 streamlit==1.65.0
 pandas==2.3.3
 scikit-learn==1.2.2
-numpy
+numpy==1.26.4
 matplotlib
-joblib
+joblib==1.2.0
 google-generativeai
 
