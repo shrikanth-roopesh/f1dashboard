@@ -38,9 +38,20 @@ def load_stats():
 
 try:
     M = load_models()
-except Exception:
-    st.warning("Models not found. Run the training notebook (train_models_v4) so the files appear in the "
-               "models folder, then reload this page.")
+except Exception as e:
+    st.error("The prediction models couldn't be loaded, so this page can't run right now.")
+    with st.expander("Technical details (for fixing it)"):
+        st.write("Looking for models in:", MODELS)
+        if os.path.isdir(MODELS):
+            st.write("Files found there:", sorted(os.listdir(MODELS)))
+        else:
+            st.write("That folder does not exist here. The 'models' folder must sit in the same folder as app.py.")
+        try:
+            import sklearn
+            st.write("scikit-learn version installed here:", sklearn.__version__)
+        except Exception:
+            st.write("scikit-learn is NOT installed here. Add it to requirements.txt.")
+        st.write("Error:", f"{type(e).__name__}: {e}")
     st.stop()
 
 stats = load_stats()
