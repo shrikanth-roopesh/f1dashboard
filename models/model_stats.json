@@ -1,0 +1,59 @@
+{
+  "test_seasons": "2025-2026",
+  "test_races_rows": 847,
+  "position_mae": 3.59,
+  "baseline_mae": 3.4,
+  "range50_coverage": 0.505,
+  "range50_width": 4.8,
+  "range80_coverage": 0.695,
+  "range80_width": 8.0,
+  "brier_win": 0.0284,
+  "brier_podium": 0.0631,
+  "calibration": [
+    {
+      "Start": "P1",
+      "races": 41,
+      "predicted_win_pct": 41.4,
+      "actual_win_pct": 68.3,
+      "predicted_podium_pct": 72.7,
+      "actual_podium_pct": 82.9
+    },
+    {
+      "Start": "P2-P3",
+      "races": 82,
+      "predicted_win_pct": 13.1,
+      "actual_win_pct": 13.4,
+      "predicted_podium_pct": 60.0,
+      "actual_podium_pct": 63.4
+    },
+    {
+      "Start": "P4-P6",
+      "races": 123,
+      "predicted_win_pct": 3.4,
+      "actual_win_pct": 0.8,
+      "predicted_podium_pct": 23.4,
+      "actual_podium_pct": 22.8
+    },
+    {
+      "Start": "P7-P10",
+      "races": 164,
+      "predicted_win_pct": 1.0,
+      "actual_win_pct": 0.0,
+      "predicted_podium_pct": 4.3,
+      "actual_podium_pct": 3.0
+    },
+    {
+      "Start": "P11+",
+      "races": 437,
+      "predicted_win_pct": 0.3,
+      "actual_win_pct": 0.2,
+      "predicted_podium_pct": 2.1,
+      "actual_podium_pct": 0.9
+    }
+  ],
+  "defaults": {
+    "avg_grid_to_finish": 0.0,
+    "avg_finish": 10.581480512686372,
+    "circuit_volatility": 3.6191472665445983
+  }
+}
